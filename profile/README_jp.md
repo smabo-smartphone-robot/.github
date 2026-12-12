@@ -28,19 +28,20 @@ smaboには、以下のような特徴があります。
 
 # しくみ
 
-```
- smabo-web (browser)          smabo-ros (PC, optional)
- control, visualization       Nav2, MoveIt 2
-        |                              |
-        +---------- WebSocket ---------+
-                        |
-        smabo-app (phone): the server (:9090)
-        face, sensors, voice, image processing
-                        |
-                    WebSocket
-                        |
-        smabo-esp32 (or smabo-sim)
-        motors, servos, encoders, LiDAR
+```mermaid
+flowchart LR
+  subgraph phone["📱 スマホ"]
+    app["📱 smabo-app<br/>顔・センサー・音声認識・画像処理"]
+    hub["サーバー :9090<br/>（アプリの中）"]
+  end
+  web["🖥️ smabo-web<br/>ブラウザ"]
+  esp["🔌 smabo-esp32<br/>モータ・サーボ・LiDAR"]
+  ext["🤖 外部のプログラム<br/>smabo-ros など（PC）"]
+  app <-->|WebSocket| hub
+  web <-->|WebSocket| hub
+  esp <-->|WebSocket| hub
+  ext <-->|WebSocket| hub
+  app -.->|"カメラ映像（WebRTC）"| web
 ```
 
 スマホの smabo-app がサーバーになり、すべての機器が同じ Wi-Fi からつながって、メッセージが中継されます。smabo-ros は、ナビゲーションや動作計画を使うときだけ加えます（smabo-web のナビゲーション・動作計画のタブは、smabo-ros の rosbridge に直接つなぎます）。
