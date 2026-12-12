@@ -33,7 +33,7 @@ body:
       description: 関係しそうなものだけで構いません
       placeholder: |
         - ロボットの構成: 台車（DG01D-E / TT モータ）、アーム、LiDAR など
-        - brain: smabo-brain / smabo-brain-ros（バージョンまたはコミット）
+        - smabo-app / smabo-ros: バージョンまたはコミット
         - スマホの機種と OS: 
         - ブラウザ: 
   - type: textarea
