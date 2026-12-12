@@ -28,19 +28,20 @@ No robot yet? Try smabo-web and smabo-ros with [smabo-sim](https://github.com/sm
 
 # How it fits together
 
-```
- smabo-web (browser)          smabo-ros (PC, optional)
- control, visualization       Nav2, MoveIt 2
-        |                              |
-        +---------- WebSocket ---------+
-                        |
-        smabo-app (phone): the server (:9090)
-        face, sensors, voice, image processing
-                        |
-                    WebSocket
-                        |
-        smabo-esp32 (or smabo-sim)
-        motors, servos, encoders, LiDAR
+```mermaid
+flowchart LR
+  subgraph phone["📱 phone"]
+    app["📱 smabo-app<br/>face, sensors, speech, vision"]
+    hub["server :9090<br/>(inside the app)"]
+  end
+  web["🖥️ smabo-web<br/>browser"]
+  esp["🔌 smabo-esp32<br/>motors, servos, LiDAR"]
+  ext["🤖 outside programs<br/>smabo-ros etc. (PC)"]
+  app <-->|WebSocket| hub
+  web <-->|WebSocket| hub
+  esp <-->|WebSocket| hub
+  ext <-->|WebSocket| hub
+  app -.->|"camera (WebRTC)"| web
 ```
 
 smabo-app on the phone is the server: every device connects to it over the same Wi-Fi, and it relays the messages between them. Add smabo-ros only for navigation and motion planning (smabo-web's Navigation and Motion Plan tabs talk to smabo-ros's rosbridge directly).
