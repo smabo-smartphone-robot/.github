@@ -2,6 +2,32 @@
 
 *[English](./README.md) / 日本語*
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hero_ja.webp" alt="smabo" width="300">
+</p>
+
+<h3 align="center">手持ちのスマホが顔とセンサーになる、手のひらサイズのロボット</h3>
+
+<p align="center"><a href="https://smabo-smartphone-robot.github.io/">紹介サイト</a> ・ <a href="https://smabo-smartphone-robot.github.io/guides/startup/">起動ガイド</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">実機なしで試す</a></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/robots.jpg" alt="組み替えて、ハンド・首振り・移動ロボット・ロボットアーム・ナビゲーションに" width="880"><br>
+  <b>組み替えて、ハンド・首振り・移動ロボット・ロボットアーム・ナビゲーションに</b>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="工具なしで組み立て" width="270"><br><b>工具なしで組み立て</b><br>3D プリンターの部品をブロックのように</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="スマホが顔になる" width="270"><br><b>スマホが顔になる</b><br>表情・視線・おしゃべり</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="見て、追いかける" width="270"><br><b>見て、追いかける</b><br>色・顔・マーカー・QR コード</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="アームを動かす" width="270"><br><b>アームを動かす</b><br>ブラウザから、MoveIt 2 の計画でも</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="自分で走る" width="270"><br><b>自分で走る</b><br>地図を作って、目的地まで</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="手を振る" width="270"><br><b>手を振る</b><br>操作しても、smabo に任せても</td>
+  </tr>
+</table>
+
 本organizationでは、スマートフォンが入るロボット「smabo」に関するリポジトリを管理しています。
 
 smaboには、以下のような特徴があります。
@@ -44,7 +70,7 @@ flowchart LR
   app -.->|"カメラ映像（WebRTC）"| web
 ```
 
-スマホの smabo-app がサーバーになり、すべての機器が同じ Wi-Fi からつながって、メッセージが中継されます。smabo-ros は、ナビゲーションや動作計画を使うときだけ加えます（smabo-web のナビゲーション・動作計画のタブは、smabo-ros の rosbridge に直接つなぎます）。
+スマホの smabo-app がサーバーになり、すべての機器が同じ Wi-Fi からつながって、メッセージが中継されます。smabo-ros は、ナビゲーションや動作計画を使うときだけ加えます（操作画面は smabo-ros が自分で配ります）。
 
 # リポジトリ
 
