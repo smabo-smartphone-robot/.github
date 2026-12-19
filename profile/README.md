@@ -17,14 +17,14 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="Snaps together" width="270"><br><b>Snaps together</b><br>3D-printed parts, no tools</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="Your phone is its face" width="270"><br><b>Your phone is its face</b><br>Expressions, gaze and speech</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="Sees and follows" width="270"><br><b>Sees and follows</b><br>Colors, faces, markers, QR codes</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="Snaps together" width="230"><br><b>Snaps together</b><br>3D-printed parts, no tools</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="Your phone is its face" width="230"><br><b>Your phone is its face</b><br>Expressions, gaze and speech</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="Sees and follows" width="230"><br><b>Sees and follows</b><br>Colors, faces, markers, QR codes</td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="Moves an arm" width="270"><br><b>Moves an arm</b><br>From the browser, or planned by MoveIt 2</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="Drives itself" width="270"><br><b>Drives itself</b><br>Builds a map and goes to the goal</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="Waves its hands" width="270"><br><b>Waves its hands</b><br>Move them yourself, or leave it to smabo</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="Moves an arm" width="230"><br><b>Moves an arm</b><br>From the browser, or planned by MoveIt 2</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="Drives itself" width="230"><br><b>Drives itself</b><br>Builds a map and goes to the goal</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="Waves its hands" width="230"><br><b>Waves its hands</b><br>Move them yourself, or leave it to smabo</td>
   </tr>
 </table>
 
