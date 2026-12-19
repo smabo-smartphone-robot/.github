@@ -17,14 +17,14 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="工具なしで組み立て" width="270"><br><b>工具なしで組み立て</b><br>3D プリンターの部品をブロックのように</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="スマホが顔になる" width="270"><br><b>スマホが顔になる</b><br>表情・視線・おしゃべり</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="見て、追いかける" width="270"><br><b>見て、追いかける</b><br>色・顔・マーカー・QR コード</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="工具なしで組み立て" width="230"><br><b>工具なしで組み立て</b><br>3D プリンターの部品をブロックのように</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="スマホが顔になる" width="230"><br><b>スマホが顔になる</b><br>表情・視線・おしゃべり</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="見て、追いかける" width="230"><br><b>見て、追いかける</b><br>色・顔・マーカー・QR コード</td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="アームを動かす" width="270"><br><b>アームを動かす</b><br>ブラウザから、MoveIt 2 の計画でも</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="自分で走る" width="270"><br><b>自分で走る</b><br>地図を作って、目的地まで</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="手を振る" width="270"><br><b>手を振る</b><br>操作しても、smabo に任せても</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="アームを動かす" width="230"><br><b>アームを動かす</b><br>ブラウザから、MoveIt 2 の計画でも</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="自分で走る" width="230"><br><b>自分で走る</b><br>地図を作って、目的地まで</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="手を振る" width="230"><br><b>手を振る</b><br>操作しても、smabo に任せても</td>
   </tr>
 </table>
 
