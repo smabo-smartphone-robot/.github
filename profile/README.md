@@ -2,6 +2,32 @@
 
 *English / [日本語](./README_jp.md)*
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hero_en.webp" alt="smabo" width="300">
+</p>
+
+<h3 align="center">A palm-sized robot whose face and sensors are your own phone</h3>
+
+<p align="center"><a href="https://smabo-smartphone-robot.github.io/en/">Website</a> ・ <a href="https://smabo-smartphone-robot.github.io/en/guides/startup/">Startup guide</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">Try it without a robot</a></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/robots.jpg" alt="One smabo, many shapes: hands, neck, mobile robot, robot arm and navigation" width="880"><br>
+  <b>One smabo, many shapes: hands, neck, mobile robot, robot arm and navigation</b>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/assemble.gif" alt="Snaps together" width="270"><br><b>Snaps together</b><br>3D-printed parts, no tools</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/face.gif" alt="Your phone is its face" width="270"><br><b>Your phone is its face</b><br>Expressions, gaze and speech</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/follow.gif" alt="Sees and follows" width="270"><br><b>Sees and follows</b><br>Colors, faces, markers, QR codes</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/arm.gif" alt="Moves an arm" width="270"><br><b>Moves an arm</b><br>From the browser, or planned by MoveIt 2</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/nav.gif" alt="Drives itself" width="270"><br><b>Drives itself</b><br>Builds a map and goes to the goal</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/hand.gif" alt="Waves its hands" width="270"><br><b>Waves its hands</b><br>Move them yourself, or leave it to smabo</td>
+  </tr>
+</table>
+
 This organization manages the repositories for **smabo**, a robot that holds your smartphone.
 
 smabo has the following features:
@@ -44,7 +70,7 @@ flowchart LR
   app -.->|"camera (WebRTC)"| web
 ```
 
-smabo-app on the phone is the server: every device connects to it over the same Wi-Fi, and it relays the messages between them. Add smabo-ros only for navigation and motion planning (smabo-web's Navigation and Motion Plan tabs talk to smabo-ros's rosbridge directly).
+smabo-app on the phone is the server: every device connects to it over the same Wi-Fi, and it relays the messages between them. Add smabo-ros only for navigation and motion planning (smabo-ros serves its own control screen).
 
 # Repositories
 
