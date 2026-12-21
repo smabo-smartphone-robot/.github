@@ -20,7 +20,7 @@ smabo に興味を持っていただきありがとうございます。不具�
 
 smabo はリポジトリが分かれています。トピックやメッセージの形を変えるときは、次の順で進めてください。
 
-1. [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol) の `protocol.json` を直し、`python3 gen.py` で各リポジトリの写しを作り直す
+1. [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol) の `protocol.json`（型の中身は `messages.json`）を直し、`python3 gen.py` で各リポジトリの写しを作り直す
 2. 影響を受ける各リポジトリにプルリクエストを出す
 3. **各リポジトリのブランチ名をそろえる**。smabo-protocol の CI は、同じ名前のブランチがあればそれを取得して、プロトコルの写しが一致しているかを確かめます
 
@@ -37,5 +37,5 @@ Thanks for your interest in smabo. Bug reports, ideas, documentation fixes and p
 
 - **Issues:** use the bug report or feature request template. Not sure which repository? Open it in [smabo-app](https://github.com/smabo-smartphone-robot/smabo-app). Please remove Wi-Fi passwords from logs.
 - **Pull requests:** branch from `main`, run the repository's tests, and fill in the template (summary, changes, how it was tested).
-- **Changes across repositories:** edit `protocol.json` in [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol), run `python3 gen.py`, then open a pull request in each affected repository **with the same branch name**, so the CI of smabo-protocol checks them together.
+- **Changes across repositories:** edit `protocol.json` (and `messages.json` for the types) in [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol), run `python3 gen.py`, then open a pull request in each affected repository **with the same branch name**, so the CI of smabo-protocol checks them together.
 - Guides and design docs: <https://smabo-smartphone-robot.github.io/>

@@ -70,7 +70,7 @@ flowchart LR
   app -.->|"camera (WebRTC)"| web
 ```
 
-smabo-app on the phone is the server: every device connects to it over the same Wi-Fi, and it relays the messages between them. Add smabo-ros only for navigation and motion planning (smabo-ros serves its own control screen).
+smabo-app on the phone is the server: every device and program connects to the same address over the same Wi-Fi, and the server hands each message to whoever asked for it. Add smabo-ros only for navigation and motion planning (smabo-ros serves its own control screen).
 
 # Repositories
 
@@ -78,7 +78,7 @@ The repositories related to smabo are as follows:
 - [smabo-app](https://github.com/smabo-smartphone-robot/smabo-app)
     - The smartphone app
     - Uses the phone as the robot's sensors and face
-    - The server that relays communication between smabo's components; speech recognition and image processing
+    - The server smabo's components connect to; speech recognition, image processing and the conversation with an LLM
 - [smabo-esp32](https://github.com/smabo-smartphone-robot/smabo-esp32)
     - Firmware for the ESP32 microcontroller
     - Controls the robot's actuators (motors, etc.)
@@ -91,11 +91,14 @@ The repositories related to smabo are as follows:
     - Contains smabo's assembly instructions
     - Manages the STL and STEP files for each part
 - [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim)
-    - A simulator that stands in for smabo-esp32 (MuJoCo)
+    - A simulator that stands in for smabo-esp32 and the phone (MuJoCo)
     - Try smabo-web and smabo-ros as they are, without the real robot
 - [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol)
     - The single source of the protocol between the repositories (topics and types)
     - Generates the definition files each repository uses
+- [smabo-extension-template](https://github.com/smabo-smartphone-robot/smabo-extension-template)
+    - A template for your own program that connects to smabo (Python, no ROS 2 needed)
+    - With three examples: driving, adding a tool for the LLM, and replacing the speech recognition
 - [smabo-smartphone-robot.github.io](https://github.com/smabo-smartphone-robot/smabo-smartphone-robot.github.io)
     - Manages the smabo site (overview, setup instructions, design docs, etc.)
 

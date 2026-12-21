@@ -70,7 +70,7 @@ flowchart LR
   app -.->|"カメラ映像（WebRTC）"| web
 ```
 
-スマホの smabo-app がサーバーになり、すべての機器が同じ Wi-Fi からつながって、メッセージが中継されます。smabo-ros は、ナビゲーションや動作計画を使うときだけ加えます（操作画面は smabo-ros が自分で配ります）。
+スマホの smabo-app がサーバーになり、すべての機器とプログラムが、同じ Wi-Fi から同じアドレスにつながります。サーバーは、届いたメッセージを、それを申し込んだ相手に配ります。smabo-ros は、ナビゲーションや動作計画を使うときだけ加えます（操作画面は smabo-ros が自分で配ります）。
 
 # リポジトリ
 
@@ -78,7 +78,7 @@ smaboに関するリポジトリは、以下の通りです。
 - [smabo-app](https://github.com/smabo-smartphone-robot/smabo-app)
     - スマートフォンアプリ
     - スマホをロボットのセンサ、ロボットの顔として使用
-    - 各コンポーネントからの通信を中継するサーバー、音声認識・画像処理の担当
+    - 各コンポーネントがつなぐサーバー、音声認識・画像処理、LLM との会話の担当
 - [smabo-esp32](https://github.com/smabo-smartphone-robot/smabo-esp32)
     - ESP32マイコンのファームウェア
     - ロボットのアクチュエータ（モータなど）を制御
@@ -91,11 +91,14 @@ smaboに関するリポジトリは、以下の通りです。
     - smaboの組み立て手順を記載
     - 各パーツのstl, stepファイルを管理
 - [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim)
-    - smabo-esp32の代わりに動くシミュレータ（MuJoCo）
+    - smabo-esp32とスマホの代わりに動くシミュレータ（MuJoCo）
     - 実機がなくても、smabo-webとsmabo-rosをそのまま試せる
 - [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol)
     - リポジトリ間の通信の決めごと（トピックと型）の正本
     - 各リポジトリで使う定義ファイルを生成
+- [smabo-extension-template](https://github.com/smabo-smartphone-robot/smabo-extension-template)
+    - smaboにつなぐ自分のプログラムのテンプレート（Python、ROS 2 不要）
+    - 走らせる、LLMのツールを足す、音声認識を替える、の3つの例つき
 - [smabo-smartphone-robot.github.io](https://github.com/smabo-smartphone-robot/smabo-smartphone-robot.github.io)
     - smaboのサイトの管理（概要、セットアップ手順、設計書など）
 
