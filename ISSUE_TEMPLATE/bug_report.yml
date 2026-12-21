@@ -19,7 +19,7 @@ body:
     attributes:
       label: 再現手順 / Steps to reproduce
       placeholder: |
-        1. smabo-web の Drive タブを開く
+        1. smabo-web の「走行」タブを開く
         2. ジョイスティックを前に倒す
         3. ...
   - type: textarea
