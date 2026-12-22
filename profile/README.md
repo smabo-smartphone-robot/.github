@@ -46,11 +46,11 @@ For more details, see the [smabo introduction site](https://smabo-smartphone-rob
 | [Face and expressions](https://smabo-smartphone-robot.github.io/en/guides/smabo_face/) | The phone's screen becomes smabo's face; change its expression and gaze | smabo-app |
 | [Audio processing](https://smabo-smartphone-robot.github.io/en/guides/audioproc/) | Talk to it after a wake word (speech recognition); make it say anything | smabo-app |
 | [Image processing](https://smabo-smartphone-robot.github.io/en/guides/imgproc/) | Recognizes AR markers, colors, faces and QR codes with the camera, and follows them with its eyes, neck or wheels | smabo-app |
-| Manual control | Drive with a joystick and move the servos from the browser | smabo-app + smabo-web + smabo-esp32 |
-| [Navigation](https://smabo-smartphone-robot.github.io/en/guides/nav/) | Builds a map with its LiDAR (SLAM) and drives itself to a goal | smabo-app + smabo-esp32 + smabo-ros |
-| [Motion planning](https://smabo-smartphone-robot.github.io/en/guides/plan/) | Plans and runs arm motions with MoveIt 2 | smabo-app + smabo-esp32 + smabo-ros |
+| Manual control | Drive with a joystick and move the servos from the browser | smabo-app + smabo-web + smabo-mcu |
+| [Navigation](https://smabo-smartphone-robot.github.io/en/guides/nav/) | Builds a map with its LiDAR (SLAM) and drives itself to a goal | smabo-app + smabo-mcu + smabo-ros |
+| [Motion planning](https://smabo-smartphone-robot.github.io/en/guides/plan/) | Plans and runs arm motions with MoveIt 2 | smabo-app + smabo-mcu + smabo-ros |
 
-No robot yet? Try smabo-web and smabo-ros with [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim) (the server: smabo-app, or smabo_hub on a PC).
+No robot yet? Try smabo-web and smabo-ros with [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim) (the server: smabo-app, or smabo_server on a PC).
 
 # How it fits together
 
@@ -58,15 +58,15 @@ No robot yet? Try smabo-web and smabo-ros with [smabo-sim](https://github.com/sm
 flowchart LR
   subgraph phone["📱 phone"]
     app["📱 smabo-app<br/>face, sensors, speech, vision"]
-    hub["server :9090<br/>(inside the app)"]
+    server["server :9090<br/>(inside the app)"]
   end
   web["🖥️ smabo-web<br/>browser"]
-  esp["🔌 smabo-esp32<br/>motors, servos, LiDAR"]
+  mcu["🔌 smabo-mcu<br/>motors, servos, LiDAR"]
   ext["🤖 outside programs<br/>smabo-ros etc. (PC)"]
-  app <-->|WebSocket| hub
-  web <-->|WebSocket| hub
-  esp <-->|WebSocket| hub
-  ext <-->|WebSocket| hub
+  app <-->|WebSocket| server
+  web <-->|WebSocket| server
+  mcu <-->|WebSocket| server
+  ext <-->|WebSocket| server
   app -.->|"camera (WebRTC)"| web
 ```
 
@@ -79,8 +79,8 @@ The repositories related to smabo are as follows:
     - The smartphone app
     - Uses the phone as the robot's sensors and face
     - The server smabo's components connect to; speech recognition, image processing and the conversation with an LLM
-- [smabo-esp32](https://github.com/smabo-smartphone-robot/smabo-esp32)
-    - Firmware for the ESP32 microcontroller
+- [smabo-mcu](https://github.com/smabo-smartphone-robot/smabo-mcu)
+    - Firmware for the microcontroller (ESP32 by default)
     - Controls the robot's actuators (motors, etc.)
 - [smabo-ros](https://github.com/smabo-smartphone-robot/smabo-ros)
     - Connects to smabo-app's server and turns smabo's messages into ROS 2 communication (DDS)
@@ -91,7 +91,7 @@ The repositories related to smabo are as follows:
     - Contains smabo's assembly instructions
     - Manages the STL and STEP files for each part
 - [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim)
-    - A simulator that stands in for smabo-esp32 and the phone (MuJoCo)
+    - A simulator that stands in for smabo-mcu and the phone (MuJoCo)
     - Try smabo-web and smabo-ros as they are, without the real robot
 - [smabo-protocol](https://github.com/smabo-smartphone-robot/smabo-protocol)
     - The single source of the protocol between the repositories (topics and types)
@@ -105,7 +105,7 @@ The repositories related to smabo are as follows:
 # Getting started
 
 1. Build smabo from 3D-printed parts with the assembly guides on the [smabo introduction site](https://smabo-smartphone-robot.github.io/en/) (part files in [smabo-hardware](https://github.com/smabo-smartphone-robot/smabo-hardware))
-2. Start and connect smabo-app, smabo-web and smabo-esp32 by following the [startup guide](https://smabo-smartphone-robot.github.io/en/guides/startup/)
+2. Start and connect smabo-app, smabo-web and smabo-mcu by following the [startup guide](https://smabo-smartphone-robot.github.io/en/guides/startup/)
 
 # Contributing
 
