@@ -8,7 +8,7 @@
 
 <h3 align="center">手持ちのスマホが顔とセンサーになる、手のひらサイズのロボット</h3>
 
-<p align="center"><a href="https://smabo-smartphone-robot.github.io/">紹介サイト</a> ・ <a href="https://smabo-smartphone-robot.github.io/guides/startup/">起動ガイド</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">実機なしで試す</a></p>
+<p align="center"><a href="https://smabo-smartphone-robot.github.io/ja/">紹介サイト</a> ・ <a href="https://smabo-smartphone-robot.github.io/ja/guides/startup/">起動ガイド</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">実機なしで試す</a></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/robots.jpg" alt="組み替えて、ハンド・首振り・移動ロボット・ロボットアーム・ナビゲーションに" width="880"><br>
@@ -36,19 +36,19 @@ smaboには、以下のような特徴があります。
 
 工具不要で組み立て可能なので、初学者の方にもピッタリなロボットです！
 
-詳しくは、[smabo紹介サイト](https://smabo-smartphone-robot.github.io)をご覧ください。
+詳しくは、[smabo紹介サイト](https://smabo-smartphone-robot.github.io/ja/)をご覧ください。
 
 
 # できること
 
 | 機能 | 内容 | 必要な構成 |
 |---|---|---|
-| [顔と表情](https://smabo-smartphone-robot.github.io/guides/smabo_face/) | スマホの画面が smabo の顔になり、表情や視線を変えられる | smabo-app |
-| [音声処理](https://smabo-smartphone-robot.github.io/guides/audioproc/) | ウェイクワードで話しかけると音声認識し、好きな文章を話す | smabo-app |
-| [画像処理](https://smabo-smartphone-robot.github.io/guides/imgproc/) | カメラで AR マーカー・色・顔・QR を認識し、目や首、走行で追いかける | smabo-app |
+| [顔と表情](https://smabo-smartphone-robot.github.io/ja/guides/smabo_face/) | スマホの画面が smabo の顔になり、表情や視線を変えられる | smabo-app |
+| [音声処理](https://smabo-smartphone-robot.github.io/ja/guides/audioproc/) | ウェイクワードで話しかけると音声認識し、好きな文章を話す | smabo-app |
+| [画像処理](https://smabo-smartphone-robot.github.io/ja/guides/imgproc/) | カメラで AR マーカー・色・顔・QR を認識し、目や首、走行で追いかける | smabo-app |
 | 手動操作 | ブラウザのジョイスティックで走行、スライダーでサーボを操作 | smabo-app + smabo-web + smabo-mcu |
-| [ナビゲーション](https://smabo-smartphone-robot.github.io/guides/nav/) | LiDAR で地図を作り（SLAM）、指定した場所まで自律移動 | smabo-app + smabo-mcu + smabo-ros |
-| [動作計画](https://smabo-smartphone-robot.github.io/guides/plan/) | MoveIt 2 でアームの動きを計画して実行 | smabo-app + smabo-mcu + smabo-ros |
+| [ナビゲーション](https://smabo-smartphone-robot.github.io/ja/guides/nav/) | LiDAR で地図を作り（SLAM）、指定した場所まで自律移動 | smabo-app + smabo-mcu + smabo-ros |
+| [動作計画](https://smabo-smartphone-robot.github.io/ja/guides/plan/) | MoveIt 2 でアームの動きを計画して実行 | smabo-app + smabo-mcu + smabo-ros |
 
 実機がなくても、[smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim) で smabo-web と smabo-ros を試せます（サーバーは smabo-app、または PC で動かす smabo_server）。
 
@@ -104,8 +104,8 @@ smaboに関するリポジトリは、以下の通りです。
 
 # はじめかた
 
-1. [smabo紹介サイト](https://smabo-smartphone-robot.github.io) の組み立てガイドで、3Dプリントした部品を組み立てる（部品のデータは [smabo-hardware](https://github.com/smabo-smartphone-robot/smabo-hardware)）
-2. [起動手順](https://smabo-smartphone-robot.github.io/guides/startup/) に沿って、smabo-app・smabo-web・smabo-mcu を起動してつなぐ
+1. [smabo紹介サイト](https://smabo-smartphone-robot.github.io/ja/) の組み立てガイドで、3Dプリントした部品を組み立てる（部品のデータは [smabo-hardware](https://github.com/smabo-smartphone-robot/smabo-hardware)）
+2. [起動手順](https://smabo-smartphone-robot.github.io/ja/guides/startup/) に沿って、smabo-app・smabo-web・smabo-mcu を起動してつなぐ
 
 # 貢献
 

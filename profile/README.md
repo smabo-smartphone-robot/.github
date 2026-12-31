@@ -8,7 +8,7 @@
 
 <h3 align="center">A palm-sized robot whose face and sensors are your own phone</h3>
 
-<p align="center"><a href="https://smabo-smartphone-robot.github.io/en/">Website</a> ・ <a href="https://smabo-smartphone-robot.github.io/en/guides/startup/">Startup guide</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">Try it without a robot</a></p>
+<p align="center"><a href="https://smabo-smartphone-robot.github.io/">Website</a> ・ <a href="https://smabo-smartphone-robot.github.io/guides/startup/">Startup guide</a> ・ <a href="https://github.com/smabo-smartphone-robot/smabo-sim">Try it without a robot</a></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/smabo-smartphone-robot/.github/main/profile/images/robots.jpg" alt="One smabo, many shapes: hands, neck, mobile robot, robot arm and navigation" width="880"><br>
@@ -43,12 +43,12 @@ For more details, see the [smabo introduction site](https://smabo-smartphone-rob
 
 | Feature | What it does | What you need |
 |---|---|---|
-| [Face and expressions](https://smabo-smartphone-robot.github.io/en/guides/smabo_face/) | The phone's screen becomes smabo's face; change its expression and gaze | smabo-app |
-| [Audio processing](https://smabo-smartphone-robot.github.io/en/guides/audioproc/) | Talk to it after a wake word (speech recognition); make it say anything | smabo-app |
-| [Image processing](https://smabo-smartphone-robot.github.io/en/guides/imgproc/) | Recognizes AR markers, colors, faces and QR codes with the camera, and follows them with its eyes, neck or wheels | smabo-app |
+| [Face and expressions](https://smabo-smartphone-robot.github.io/guides/smabo_face/) | The phone's screen becomes smabo's face; change its expression and gaze | smabo-app |
+| [Audio processing](https://smabo-smartphone-robot.github.io/guides/audioproc/) | Talk to it after a wake word (speech recognition); make it say anything | smabo-app |
+| [Image processing](https://smabo-smartphone-robot.github.io/guides/imgproc/) | Recognizes AR markers, colors, faces and QR codes with the camera, and follows them with its eyes, neck or wheels | smabo-app |
 | Manual control | Drive with a joystick and move the servos from the browser | smabo-app + smabo-web + smabo-mcu |
-| [Navigation](https://smabo-smartphone-robot.github.io/en/guides/nav/) | Builds a map with its LiDAR (SLAM) and drives itself to a goal | smabo-app + smabo-mcu + smabo-ros |
-| [Motion planning](https://smabo-smartphone-robot.github.io/en/guides/plan/) | Plans and runs arm motions with MoveIt 2 | smabo-app + smabo-mcu + smabo-ros |
+| [Navigation](https://smabo-smartphone-robot.github.io/guides/nav/) | Builds a map with its LiDAR (SLAM) and drives itself to a goal | smabo-app + smabo-mcu + smabo-ros |
+| [Motion planning](https://smabo-smartphone-robot.github.io/guides/plan/) | Plans and runs arm motions with MoveIt 2 | smabo-app + smabo-mcu + smabo-ros |
 
 No robot yet? Try smabo-web and smabo-ros with [smabo-sim](https://github.com/smabo-smartphone-robot/smabo-sim) (the server: smabo-app, or smabo_server on a PC).
 
@@ -104,8 +104,8 @@ The repositories related to smabo are as follows:
 
 # Getting started
 
-1. Build smabo from 3D-printed parts with the assembly guides on the [smabo introduction site](https://smabo-smartphone-robot.github.io/en/) (part files in [smabo-hardware](https://github.com/smabo-smartphone-robot/smabo-hardware))
-2. Start and connect smabo-app, smabo-web and smabo-mcu by following the [startup guide](https://smabo-smartphone-robot.github.io/en/guides/startup/)
+1. Build smabo from 3D-printed parts with the assembly guides on the [smabo introduction site](https://smabo-smartphone-robot.github.io/) (part files in [smabo-hardware](https://github.com/smabo-smartphone-robot/smabo-hardware))
+2. Start and connect smabo-app, smabo-web and smabo-mcu by following the [startup guide](https://smabo-smartphone-robot.github.io/guides/startup/)
 
 # Contributing
 
